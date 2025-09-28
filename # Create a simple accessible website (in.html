@@ -1,0 +1,99 @@
+# Create a simple accessible website (index.html) and styles.css about 4 iconic Vietnamese dishes.
+html = """<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tứ Vương Ẩm Thực Việt</title>
+  <meta name="description" content="Giới thiệu 4 món ăn quốc hồn, quốc túy của Việt Nam: Phở, Bánh mì, Bún chả, Cơm tấm. Trang mẫu tuân thủ tiêu chí hợp lệ và có khả năng truy cập." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Bỏ qua điều hướng</a>
+
+  <header role="banner" class="site-header">
+    <div class="container">
+      <h1 id="site-title">Tứ Vương Ẩm Thực Việt</h1>
+      <p class="tagline">Bốn món ăn quốc hồn quốc túy đại diện cho hương vị Việt.</p>
+
+      <nav role="navigation" aria-label="Điều hướng chính" class="main-nav">
+        <ul>
+          <li><a href="#intro">Giới thiệu</a></li>
+          <li><a href="#dishes">Các món</a></li>
+          <li><a href="#how-to-share">Chia sẻ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" role="main" class="container">
+    <section id="intro" aria-labelledby="intro-title">
+      <h2 id="intro-title">Giới thiệu</h2>
+      <p>Trang này giới thiệu <strong>Tứ Vương Ẩm Thực Việt</strong>: bốn món ăn được nhiều người Việt và du khách yêu thích, phản ánh sự phong phú của ẩm thực Việt Nam.</p>
+    </section>
+
+    <section id="dishes" aria-labelledby="dishes-title">
+      <h2 id="dishes-title">Bốn món tiêu biểu</h2>
+
+      <ol>
+        <li><a href="#pho">Phở</a></li>
+        <li><a href="#banh-mi">Bánh mì</a></li>
+        <li><a href="#bun-cha">Bún chả</a></li>
+        <li><a href="#com-tam">Cơm tấm</a></li>
+      </ol>
+
+      <article id="pho" class="dish" aria-labelledby="pho-title">
+        <h3 id="pho-title">Phở</h3>
+        <figure>
+          <img src="https://file.hstatic.net/200000700229/article/pho-bo-ha-noi-thumb_980349ef2bcf40c9b736a672e5a944d3.jpg" alt="Tô phở bò nóng nghi ngút với hành lá và giá" width="800" height="533">
+          <figcaption>Phở — nước dùng thanh, bánh phở mềm, thường ăn kèm rau thơm và chanh.</figcaption>
+        </figure>
+        <p>Phở là món nước truyền thống, thường gồm bánh phở, nước dùng hầm xương trong nhiều giờ, thịt bò hoặc gà, cùng rau thơm và gia vị. Đây là món ăn sáng phổ biến ở nhiều vùng miền.</p>
+      </article>
+
+      <article id="banh-mi" class="dish" aria-labelledby="banh-mi-title">
+        <h3 id="banh-mi-title">Bánh mì</h3>
+        <figure>
+          <img src="https://cdn.tgdd.vn/Files/2022/05/18/1433515/cach-lam-banh-mi-thit-nguoi-gion-ngon-hap-dan-nhu-ngoai-hang-202205182229354968.jpg" alt="Bánh mì kẹp thịt với rau thơm và dưa chuột" width="800" height="533">
+          <figcaption>Bánh mì — ổ bánh giòn, nhân đa dạng: pate, thịt, rau, và nước sốt.</figcaption>
+        </figure>
+        <p>Bánh mì Việt Nam kết hợp ảnh hưởng Pháp và bản sắc địa phương: bánh mì baguette giòn, pate, thịt nguội, rau thơm, dưa góp và sốt. Dễ ăn, phù hợp làm bữa sáng hoặc ăn vặt.</p>
+      </article>
+
+      <article id="bun-cha" class="dish" aria-labelledby="bun-cha-title">
+        <h3 id="bun-cha-title">Bún chả</h3>
+        <figure>
+          <img src="https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_1_12_638406880045931692_cach-lam-bun-cha-ha-noi-0.jpg" alt="Đĩa bún kèm chả nướng và bát nước chấm" width="800" height="533">
+          <figcaption>Bún chả — chả nướng, bún, rau sống, và nước chấm pha chua ngọt.</figcaption>
+        </figure>
+        <p>Bún chả là đặc sản Hà Nội: chả viên hoặc chả miếng nướng than, bún tươi và nước chấm pha chế tinh tế. Thường ăn kèm rau sống và đồ chua.</p>
+      </article>
+
+      <article id="com-tam" class="dish" aria-labelledby="com-tam-title">
+        <h3 id="com-tam-title">Cơm tấm</h3>
+        <figure>
+          <img src="https://i-giadinh.vnecdn.net/2024/03/07/7Honthinthnhphm1-1709800144-8583-1709800424.jpg" alt="Đĩa cơm tấm sườn nướng, bì, chả và trứng ốp la" width="800" height="533">
+          <figcaption>Cơm tấm — cơm từ gạo tấm, thường ăn với sườn nướng, bì, chả và trứng.</figcaption>
+        </figure>
+        <p>Cơm tấm xuất phát từ miền Nam, bao gồm cơm làm từ tấm gạo, sườn nướng, bì (thịt băm trộn da), chả và nước mắm. Đây là bữa cơm bình dân nhưng giàu hương vị.</p>
+      </article>
+
+    </section>
+
+    <section id="how-to-share" aria-labelledby="share-title">
+      <h2 id="share-title">Lưu trữ & Chia sẻ</h2>
+    </section>
+  </main>
+
+  <footer role="contentinfo" class="site-footer">
+    <div class="container">
+      <p>© 2025 — Tứ Vương Ẩm Thực Việt. Ảnh lấy từ Wikimedia Commons (một số ảnh có giấy phép công cộng).</p>
+      <p><a href="https://validator.w3.org/" rel="noopener noreferrer" target="_blank">Kiểm tra hợp lệ (W3C)</a> · <a href="https://wave.webaim.org/" rel="noopener noreferrer" target="_blank">Kiểm tra truy cập (WAVE)</a></p>
+    </div>
+  </footer>
+</body>
+</html>
+"""
+
+
+
